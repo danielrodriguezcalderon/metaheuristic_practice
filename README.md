@@ -92,7 +92,7 @@ El algoritmo genético es la mejor metaheurística en 28 de las 30 instancias. S
 
 ### Generar la distribución Gamma sin *Numerical Recipes*
 
-Para no depender de `gamdev`, basta con sustituirlo por un generador propio. Para $k$ entero, una variable $\operatorname{Gamma}(k,1)$ es la suma de $k$ exponenciales independientes de media 1, por lo que puede obtenerse a partir de $k$ uniformes $U_1,\dots,U_k$ en $(0,1)$ como
+Para no depender de `gamdev`, basta con sustituirlo por un generador propio. Para $k$ entero, una variable $\mathrm{Gamma}(k,1)$ es la suma de $k$ exponenciales independientes de media 1, por lo que puede obtenerse a partir de $k$ uniformes $U_1,\dots,U_k$ en $(0,1)$ como
 
 $$
 G = -\sum_{i=1}^{k} \ln U_i .
