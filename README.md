@@ -72,6 +72,7 @@ gfortran -O2 -fwrapv Modulos.f90 nr_gamma.f90 PM.f90 -o PM
 - El argumento es el tiempo máximo de CPU, en segundos, de cada metaheurística.
 - La opción `-fwrapv` es necesaria para el generador de números aleatorios de *Numerical Recipes*.
 - Los resultados se escriben en el fichero indicado por `sol_file` y en `PM_resumen.csv`.
+- Además, para cada método se escribe un fichero de traza `PM_<método>_r1.csv` con la evolución de las evaluaciones, el tiempo de CPU, el coste de cada candidata y el mejor coste registrado.
 
 ## Resultados
 
