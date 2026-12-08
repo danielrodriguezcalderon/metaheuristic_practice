@@ -31,7 +31,7 @@ $$
 - Voraces por columnas **G1var** (máxima cobertura nueva) y **G2var** (máxima cobertura nueva por unidad de coste).
 - Voraces por filas **G1row** (menor coste) y **G2row** (menor coste por cobertura nueva), eligiendo en cada paso la fila descubierta con menos alternativas.
 - Sus versiones con eliminación de columnas redundantes (**+R**) y con búsqueda local (**+LS**).
-- Heurística lagrangiana (**HLagr**) y cota inferior dual (**Cinf**).
+- **R**, que parte de todas las columnas y elimina las redundantes en orden de mayor a menor coste.
 
 ### Métodos de `PM.f90`
 
@@ -88,7 +88,7 @@ Ejecución con semilla 19019 y 60 s de CPU por metaheurística en las 30 instanc
 | GVNS | `PM.f90` | 5,61 % | | |
 | G1var + LS | `P1.f90` | 3,36 % | | 23 instancias |
 
-El algoritmo genético es la mejor metaheurística en 28 de las 30 instancias. Sin embargo, la combinación G1var + LS de `P1.f90` obtiene el mejor resultado en 23 instancias, ya que construye soluciones con pocas columnas que cubren muchas filas, una estructura a la que no llegan las reglas que dividen entre el coste. El análisis completo de los métodos y de los resultados se encuentra en la memoria de la práctica.
+El algoritmo genético es la mejor metaheurística en 28 de las 30 instancias. Sin embargo, la combinación G1var + LS de `P1.f90` obtiene el mejor resultado en 23 instancias. El análisis completo de los métodos y de los resultados se encuentra en la memoria de la práctica.
 
 ### Generar la distribución Gamma sin *Numerical Recipes*
 
@@ -98,7 +98,7 @@ $$
 G = -\sum_{i=1}^{k} \ln U_i .
 $$
 
-Con este cambio los resultados son estadísticamente equivalentes, aunque no coinciden cifra a cifra con los de la memoria, ya que cambian los números aleatorios.
+Con este cambio los resultados del algoritmo genético no coinciden exactamente con los de la memoria, porque cambia la secuencia de números aleatorios.
 
 ## Licencia
 
