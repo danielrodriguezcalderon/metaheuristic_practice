@@ -1580,7 +1580,7 @@ CONTAINS
   ENDSUBROUTINE MERGESORT
 
 
-  SUBROUTINE READ_DATA2(file, CSR, r_index, CSC, c_index, n_CSR, m_CSC, c) ! Se leen los datos en el formato dado y se almacenan en CSC y CSR
+  SUBROUTINE READ_DATA2(file, CSR, r_index, CSC, c_index, n_CSR, m_CSC, c) ! Se leen los datos en el formato dado y se almacenan en CSC y CSR. Al final no fue necesario, pero se guarda por si es necesario.
 
     ! Primera pasada para obtener los tamaños; se vuelve al inicio y se leen las filas en CSR
     ! Las columnas en CSC se construyen en memoria a partir de CSR, sin releer el archivo
@@ -2387,9 +2387,9 @@ CONTAINS
 
   SUBROUTINE REPAIR_SCARCITY(CSR, r_index, CSC, c_index, n_CSR, m_CSC, c, beta, k_rcl, x, z)
 
-    ! Reparación con el criterio de escasez de Dani, adaptado de RANDOMIZED_CONSTRUCT; cada fila descubierta pesa d_i**(-beta)
+    ! Reparación con el criterio de escasez, adaptado de RANDOMIZED_CONSTRUCT; cada fila descubierta pesa d_i**(-beta)
     ! y se elige la variable con mayor cociente entre cobertura ponderada y coste c_j; después se eliminan las redundantes
-    ! Aquí cada individuo tiene su propio beta, mientras que en el código de Dani es fijo
+    ! Aquí cada individuo tiene su propio beta.
 
     IMPLICIT NONE
 
@@ -2860,7 +2860,7 @@ PROGRAM PH
 
   IMPLICIT NONE
 
-  CHARACTER(512), PARAMETER :: data_file = 'SCP20.dat', sol_file = 'PM20.sol'
+  CHARACTER(512), PARAMETER :: data_file = 'SCP19.dat', sol_file = 'PM19.sol'
   CHARACTER(512), PARAMETER :: summary_file = 'PM_resumen.csv', trace_prefix = 'PM'
 
   REAL(double_precision) :: z_ref, lagr_bound, lagr_start
