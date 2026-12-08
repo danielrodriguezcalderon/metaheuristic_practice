@@ -8,14 +8,14 @@ Se implementan en Fortran heurísticas clásicas y metaheurísticas para el prob
 
 ## El problema
 
-Dada una matriz binaria $A \in \{0,1\}^{m \times n}$ y unos costes $c_j > 0$, se busca el conjunto de columnas de menor coste que cubre todas las filas,
+Dada una matriz binaria $A \in \lbrace 0,1 \rbrace^{m \times n}$ y unos costes $c_j > 0$, se busca el conjunto de columnas de menor coste que cubre todas las filas,
 
-$$
-\min \; z(x) = \sum_{j=1}^{n} c_j x_j
+```math
+\min \quad z(x) = \sum_{j=1}^{n} c_j x_j
 \quad \text{s.a.} \quad
-\sum_{j=1}^{n} a_{ij} x_j \geq 1 \;\; \forall i,
-\qquad x \in \{0,1\}^n .
-$$
+\sum_{j=1}^{n} a_{ij} x_j \geq 1 \quad \forall i,
+\qquad x \in \lbrace 0,1 \rbrace^n .
+```
 
 ## Contenido del repositorio
 
